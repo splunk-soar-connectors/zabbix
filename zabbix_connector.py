@@ -47,7 +47,9 @@ class ZabbixConnector(BaseConnector):
             return RetVal(phantom.APP_SUCCESS, {})
 
         return RetVal(
-            action_result.set_status(phantom.APP_ERROR, "Empty response and no information in the header"),
+            action_result.set_status(
+                phantom.APP_ERROR, "Empty response and no information in the header"
+            ),
             None,
         )
 
@@ -90,7 +92,9 @@ class ZabbixConnector(BaseConnector):
             return RetVal(phantom.APP_SUCCESS, resp_json)
 
         # You should process the error returned in the json
-        message = "Error from server. Status Code: {} Data from server: {}".format(r.status_code, r.text.replace("{", "{{").replace("}", "}}"))
+        message = "Error from server. Status Code: {} Data from server: {}".format(
+            r.status_code, r.text.replace("{", "{{").replace("}", "}}")
+        )
 
         return RetVal(action_result.set_status(phantom.APP_ERROR, message), None)
 
@@ -282,7 +286,9 @@ class ZabbixConnector(BaseConnector):
             # the call to the 3rd party device or service failed, action result should contain all the error details
             # for now the return is commented out, but after implementation, return from here
             # return action_result.get_status()
-            return action_result.set_status(phantom.APP_ERROR, "Action failed while getting host information")
+            return action_result.set_status(
+                phantom.APP_ERROR, "Action failed while getting host information"
+            )
 
         result = response.get("result")
         items = result[0].get("items")
@@ -355,7 +361,9 @@ class ZabbixConnector(BaseConnector):
             # the call to the 3rd party device or service failed, action result should contain all the error details
             # for now the return is commented out, but after implementation, return from here
             # return action_result.get_status()
-            return action_result.set_status(phantom.APP_ERROR, "Action failed while executing script")
+            return action_result.set_status(
+                phantom.APP_ERROR, "Action failed while executing script"
+            )
 
         result = response.get("result")
 
