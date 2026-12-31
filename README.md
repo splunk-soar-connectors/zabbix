@@ -4,7 +4,7 @@ Publisher: Splunk Community <br>
 Connector Version: 2.0.0 <br>
 Product Vendor: Zabbix LLC <br>
 Product Name: Zabbix <br>
-Minimum Product Version: 5.4.0
+Minimum Product Version: 7.0.0
 
 Splunk SOAR connector for Zabbix
 
