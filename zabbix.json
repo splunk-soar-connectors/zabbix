@@ -16,8 +16,8 @@
         }
     ],
     "license": "Copyright (c) 2019-2026 Splunk Inc.",
-    "app_version": "2.0.0",
-    "utctime_updated": "2026-07-20T17:52:46.644391Z",
+    "app_version": "2.1.0",
+    "utctime_updated": "2026-12-31T23:34:11.822587Z",
     "package_name": "phantom_zabbix",
     "main_module": "zabbix_connector.py",
     "min_phantom_version": "7.0.0",
