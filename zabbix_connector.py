@@ -1,4 +1,4 @@
-# File: zabbix_connector.py
+# This source file is zabbix_connector.py.
 #
 # Copyright (c) 2019-2026 Splunk Inc.
 #
@@ -150,7 +150,6 @@ class ZabbixConnector(BaseConnector):
         try:
             r = request_func(
                 url,
-                # auth=(username, password),  # basic authentication
                 verify=config.get("verify_server_cert", True),
                 **kwargs,
             )
@@ -285,7 +284,6 @@ class ZabbixConnector(BaseConnector):
         if phantom.is_fail(ret_val):
             # the call to the 3rd party device or service failed, action result should contain all the error details
             # for now the return is commented out, but after implementation, return from here
-            # return action_result.get_status()
             return action_result.set_status(
                 phantom.APP_ERROR, "Action failed while getting host information"
             )
@@ -360,7 +358,6 @@ class ZabbixConnector(BaseConnector):
         if phantom.is_fail(ret_val):
             # the call to the 3rd party device or service failed, action result should contain all the error details
             # for now the return is commented out, but after implementation, return from here
-            # return action_result.get_status()
             return action_result.set_status(
                 phantom.APP_ERROR, "Action failed while executing script"
             )
